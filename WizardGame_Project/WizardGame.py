@@ -64,7 +64,7 @@ def start_combat():
             
         if player["health"] >= 0:
             print("You defeated the enemy! +100 Gold!")
-            player["gold"] += 200
+            player["gold"] += 100
             return
         else:
             print(f"You were defeated by the {enemy}!")
