@@ -17,16 +17,17 @@ The four-course program covered Python programming, HTML, and CSS, progressing f
 
 >Python Project 1 — Rock Paper Scissors Simulator:
 >Allows the user to indefinitely play against a computer in the classic game of Rock Paper Scissors. The game keeps track of the score of previous rounds and declares a winner when the user ends the program.
-
-
-<img src="images/python-rock-paper-scissors.png" width="420" alt="Sample output of Rock Paper Scissors">
-[Run demo](https://lukaskazmierczak.github.io/run/rock-paper-scissors-python.html) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/RockPaperScissors_Project)
+>
+>[Run demo](https://lukaskazmierczak.github.io/run/rock-paper-scissors-python.html) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/RockPaperScissors_Project)
+>
+><img src="images/python-rock-paper-scissors.png" width="420" alt="Sample output of Rock Paper Scissors">
 
 >Python Project 2 — Wizard Game:
 >A role-playing game with several key features, such as health, gold and random locations. At each location, the user may choose from a variety of decisions, which has varying effects. The goal is earn as much gold as possible by the time health is 0.
-
-<img src="images/python-wizard-game.png" width="710" alt="Sample output of the Wizard Game">
-[Run demo](https://lukaskazmierczak.github.io/run/wizard-game.html) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/WizardGame_Project)
+>
+>[Run demo](https://lukaskazmierczak.github.io/run/wizard-game.html) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/WizardGame_Project)
+>
+><img src="images/python-wizard-game.png" width="710" alt="Sample output of the Wizard Game">
 
 **Program Details**
 
