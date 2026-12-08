@@ -20,14 +20,14 @@ The four-course program covered Python programming, HTML, and CSS, progressing f
 >
 >[Run demo](https://lukaskazmierczak.github.io/run/rock-paper-scissors-python.html) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/RockPaperScissors_Project)
 >
-><img src="images/python-rock-paper-scissors.png" width="420" alt="Sample output of Rock Paper Scissors">
+><img src="images/python-rock-paper-scissors.png" width="400" alt="Sample output of Rock Paper Scissors">
 
 >[**Python Project 2 — Wizard Game**](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/WizardGame_Project)<br>
 >A role-playing game with several key features, such as health, gold and random locations. At each location, the user may choose from a variety of decisions, which has varying effects. The goal is earn as much gold as possible by the time health is 0.
 >
 >[Run demo](https://lukaskazmierczak.github.io/run/wizard-game.html) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/WizardGame_Project)
 >
-><img src="images/python-wizard-game.png" width="710" alt="Sample output of the Wizard Game">
+><img src="images/python-wizard-game.png" width="400" alt="Sample output of the Wizard Game">
 
 **Program Details**
 
