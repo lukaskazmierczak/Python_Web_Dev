@@ -19,6 +19,7 @@ The four-course program covered Python programming, HTML, and CSS, progressing f
 >Allows the user to indefinitely play against a computer in the classic game of Rock Paper Scissors. The game keeps track of the score of previous rounds and declares a winner when the user ends the program.
 
 
+**Sample output:**
 ```text
 Welcome to Rock, Paper, Scissors!
 Your valid choices are:
@@ -31,6 +32,7 @@ scissors: ✌️
 >Python Project 2 — Wizard Game:
 >A role-playing game with several key features, such as health, gold and random locations. At each location, the user may choose from a variety of decisions, which has varying effects. The goal is earn as much gold as possible by the time health is 0.
 
+**Sample output:**
 ```text
 What is your name, adventurer? Lukas
 Greetings Lukas
