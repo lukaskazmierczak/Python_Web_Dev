@@ -13,14 +13,11 @@ The four-course program covered Python programming, HTML, and CSS, progressing f
 
 **Featured Projects**
 
->Python Project 1 — Wizard Quest
->[Describe what the application does, its key features, and the programming concepts demonstrated.]
+>Python Project 1 — Rock Paper Scissors Simulator
+>[Allows the user to indefinitely play against a computer in the classic game of Rock Paper Scissors. The game keeps track of the score of previous rounds and declares a winner when the user ends the program.]
 
 >Python Project 2 — Wizard Game
->[Describe the application's purpose, how users interact with it, and the technical challenges addressed.]
-
->Web Development Project — About Me Website
->[Describe the website's purpose, design, and implementation using HTML and CSS.]
+>[A role-playing game with several key features, such as health, gold and random locations. At each location, the user may choose from a variety of decisions, which has varying effects. The goal is earn as much gold as possible by the time health is 0.]
 
 **Program Details**
 
