@@ -105,7 +105,7 @@ winning_message = {
 }
 
 print("Welcome to Rock, Paper, Scissors!")
-name = input("Choose a username!")
+name = input("Choose a username: ")
 print("Your valid choices are:")
 
 for valid_choice, emoji in valid_choices.items():
