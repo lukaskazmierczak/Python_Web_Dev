@@ -81,7 +81,7 @@ def getinput():
     line()
     for choice in choices:
         print(choice)
-    player_choice = input("What do you want to do?").strip().lower()
+    player_choice = input("What do you want to do? ").strip().lower()
     return player_choice
 player = {
     "health": 100,
@@ -89,8 +89,9 @@ player = {
     "gold": 0
 }
 
-player["name"] = input("What is your name adventurer")
+player["name"] = input("What is your name, adventurer? ")
 print(f"Greetings {player['name']}")
+print("Explore rooms and collect as much gold as you can before your health runs out!")
 
 choices = [
     "move on", "search", "heal", "quit"
