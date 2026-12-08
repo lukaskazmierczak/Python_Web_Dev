@@ -81,7 +81,7 @@ def getinput():
     line()
     for choice in choices:
         print(choice)
-    player_choice = input("What do you want to do?")
+    player_choice = input("What do you want to do?").strip().lower()
     return player_choice
 player = {
     "health": 100,
