@@ -53,7 +53,7 @@ def display_scoreboard(player_wins, computer_wins, numgamesplayed):
     """
     print(scoreboard)
 def display_choices(player_choice, computer_choice):
-    print(f"{name} chooses: {valid_choices [player_choice]}")
+    print(f"{name} chooses: {valid_choices.get(player_choice, player_choice)}")
     print(f"Computer chooses: {valid_choices [computer_choice]}")
 
 
@@ -113,8 +113,8 @@ for valid_choice, emoji in valid_choices.items():
 
 
 while True:
-    player_choice = input(f"{name} What is your choice! Rock, paper, or scissors? ")
-    computer_choice = choice(valid_choices.keys())
+    player_choice = input(f"{name} What is your choice! Rock, paper, or scissors? ").strip().lower()
+    computer_choice = choice(list(valid_choices.keys()))
     display_choices(player_choice, computer_choice)
 
     round_winner = find_round_winner(player_choice, computer_choice)
