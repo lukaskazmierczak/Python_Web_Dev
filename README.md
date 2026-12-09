@@ -71,4 +71,4 @@ Technologies · Python, HTML, CSS <br>
 
 
 **Fall 2026 update** <br>
-In Fall 2026 I went back through my old coursework, imported the code from my coursework repos into GitHub and cleaned it up. I used an AI assistant to help fix bugs, write these descriptions and set up the run links. The original programs are my own work from the classes listed above.
+In Fall 2026 I archived this coursework onto GitHub, using an AI assistant for formatting, writing help and code cleanup. All underlying projects and code are my own work.
