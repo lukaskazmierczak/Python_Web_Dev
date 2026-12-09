@@ -15,20 +15,18 @@ welcome_banner = """
 print(welcome_banner)
 
 player_name = input("Enter your name: ")
-num_player_fingers = int(input("Number of fingers to hold up: "))
+num_player_fingers = input("Number of fingers to hold up (1-5): ")
+while num_player_fingers not in ("1", "2", "3", "4", "5"):
+    num_player_fingers = input("Please type a number from 1 to 5: ")
+num_player_fingers = int(num_player_fingers)
 num_computer_fingers = randint(1, 5)
 
-if num_player_fingers < 1 or num_player_fingers > 5:
-    print("Invalid number of fingers!")
-    num_player_fingers = randint(1, 5)
-    
-player_choice = input("Will the sum be odd or even? ")
-if player_choice != "odd" and player_choice != "even":
-    print("Invalid choice!")
-    player_choice = "odd"
+player_choice = input("Will the sum be odd or even? ").strip().lower()
+while player_choice != "odd" and player_choice != "even":
+    player_choice = input("Please type odd or even: ").strip().lower()
 sum_fingers = num_player_fingers + num_computer_fingers
 print(f"The computer held up {num_computer_fingers} fingers")
-print(f"The sum of the num fingers is: {sum_fingers}")
+print(f"The sum of the fingers is: {sum_fingers}")
 if sum_fingers % 2 == 0 and player_choice == "even":
     print(f"{player_name} wins!")
 elif sum_fingers % 2 != 0 and player_choice == "odd":
