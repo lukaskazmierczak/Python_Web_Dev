@@ -1,6 +1,6 @@
 # Santa Search
 
-I made this game for my Grandma for Christmas when I was 12. I had just made it to my first capstone after four coding classes, and I wanted to show her and the rest of my family what I had learned. I made it after building a wizard game in my coding class, and I wrote my own game code for it. Santa lost his present, and you have to grab it without getting hit by the goblins.
+Santa Search was my first project on my own. I'd built a wizard game in my CodeWizardsHQ class, and I took what I learned and turned it into my own game just for fun. I wrote my own game code and swapped in a Santa, a present and a toy factory background. I made it for my Grandma for Christmas when I was 12, right as I reached my first capstone after four coding classes, and I wanted to show her and the rest of my family what I had learned. Santa lost his present, and you have to grab it without getting hit by the goblins.
 
 **[Play it](https://lukaskazmierczak.github.io/run/santa-search/)** · Click Start, then move Santa with W A S D
 
