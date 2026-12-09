@@ -4,6 +4,10 @@ I made this game for my Grandma for Christmas when I was 12. I had just made it 
 
 **[Play it](https://lukaskazmierczak.github.io/run/santa-search/)** · Click Start, then move Santa with W A S D
 
+<img src="../images/santa-search.gif" width="480" alt="Santa Search being played, Santa dodges the goblins and grabs the present">
+
+The GIF is a recording of the real game. A test script pressed the keys.
+
 ## Files
 - `program.py` is my game code.
 - `images` has the pictures the game uses.
