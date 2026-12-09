@@ -1,6 +1,6 @@
 # Santa Search
 
-I made this game for my Grandma for Christmas when I was 12. I had just made it to my first capstone after four coding classes, and I wanted to show her and the rest of my family what I had learned. Santa lost his present, and you have to grab it without getting hit by the goblins.
+I made this game for my Grandma for Christmas when I was 12. I had just made it to my first capstone after four coding classes, and I wanted to show her and the rest of my family what I had learned. I made it after building a wizard game in my coding class, and I wrote my own game code for it. Santa lost his present, and you have to grab it without getting hit by the goblins.
 
 **[Play it](https://lukaskazmierczak.github.io/run/santa-search/)** · Click Start, then move Santa with W A S D
 
@@ -10,7 +10,7 @@ The GIF starts and ends with clips from Christmas Day 2022. The middle part is a
 
 ## Files
 - `program.py` is my game code.
-- `images` has the pictures the game uses.
+- `images` has the pictures the game uses. I found the Santa, the present and the toy factory background online. The goblin picture came from CodeWizardsHQ.
 - `index.html` is the original page from CodeWizardsHQ. It only runs on the CodeWizardsHQ site, so the playable version is on my portfolio site.
 - `wizardlib.py` is a library from CodeWizardsHQ, not code I wrote. It adds commands like `add_image` and `check_collision`. It is included so the game can run outside CodeWizardsHQ.
 
