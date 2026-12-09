@@ -41,11 +41,6 @@ The four courses covered Python, HTML and CSS, starting with the basics and buil
 >[Play it](https://lukaskazmierczak.github.io/run/santa-search/) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/SantaSearch_Project/program.py) · Click Start, then move Santa with W A S D<br>
 >
 ><img src="images/santa-search.gif" width="400" alt="Lukas showing his Grandma and family Santa Search on Christmas Day 2022, then the game being played, Santa dodges the goblins and grabs the present"><br>
->
-><img src="images/santa-search-christmas.jpg" width="400" alt="Lukas and his family watching his Grandma play Santa Search on Christmas Day 2022"><br>
->*Showing my Grandma and my family the game on Christmas Day 2022.*<br>
->
-><img src="images/santa-search-christmas.gif" width="400" alt="Lukas and his family watching his Grandma play Santa Search on Christmas Day 2022, short clip with no sound"><br>
 
 >[**Rock Paper Scissors Simulator**](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/RockPaperScissors_Project)<br>
 >*CodeWizardsHQ · Level I · Feb 2023*<br>
