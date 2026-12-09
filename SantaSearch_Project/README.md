@@ -8,6 +8,10 @@ I made this game for my Grandma for Christmas when I was 12. I had just made it 
 
 The GIF is a recording of the real game. A test script pressed the keys.
 
+<img src="../images/santa-search-christmas.jpg" width="480" alt="Lukas and his family watching his Grandma play Santa Search on Christmas Day 2022">
+
+Showing my Grandma and my family the game on Christmas Day 2022.
+
 ## Files
 - `program.py` is my game code.
 - `images` has the pictures the game uses.
