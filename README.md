@@ -9,7 +9,7 @@ The four courses covered Python, HTML and CSS, starting with the basics and buil
 ▶ Every project runs right in your browser. Look for the **Run demo** links below, or check out my [portfolio site](https://lukaskazmierczak.github.io).
 
 ## Probability & Simulation
-*Quantum measurements are random so I need to be able to simulate randomness and check if the results match what probability predicts.*
+*Quantum measurements are random, so I need to be able to simulate randomness and check if the results match what probability predicts.*
 
 >[**Python Probability Games**](https://lukaskazmierczak.github.io/run/probability-games.html)<br>
 >*CodeWizardsHQ · Beyond Basics with Python · Jul 2022*<br>
@@ -19,7 +19,7 @@ The four courses covered Python, HTML and CSS, starting with the basics and buil
 ><img src="images/python-odds-and-evens.png" width="400" alt="Sample output of Odds and Evens"><br>
 
 ## General Programming Foundations
-*Research code has to actually work, and its the basics like planning a program, using classes and testing that make that happen.*
+*Research code has to actually work, and it's the basics like planning a program, using classes and testing that make that happen.*
 
 >[**Geometry Assistant**](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/GeometryAssistant_Project)<br>
 >*CodeWizardsHQ · Beyond Basics with Python · Jul 2022*<br>
