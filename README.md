@@ -11,26 +11,12 @@ The four-course program covered Python programming, HTML, and CSS, progressing f
 ## Probability & Simulation
 *Modeling randomness and comparing results over many trials with what probability predicts, the same approach used to analyze quantum measurements.*
 
->[**Odds and Evens**](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/OddsAndEvens_Project)<br>
+>[**Python Probability Games**](https://lukaskazmierczak.github.io/run/probability-games.html)<br>
 >*CodeWizardsHQ · Beyond Basics with Python · Jul 2022*<br>
->A version of the odds-and-evens hand game against the computer: each player holds up 1 to 5 fingers and the player calls whether the total will be odd or even. Because 1 to 5 includes three odd numbers and only two even ones, the game is not a fair 50/50: holding up an odd number and calling "even" (or an even number and calling "odd") wins 3 times out of 5. The program asks again until a valid number of fingers and a valid call are typed.<br>
->[Run demo](https://lukaskazmierczak.github.io/run/odds-and-evens.html) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/OddsAndEvens_Project/OddsAndEvens.py) · Type your name, 1 to 5 fingers, then odd or even<br>
+>Three short games built on random numbers, each with a probability idea behind it. Odds and Evens: the computer's 1 to 5 fingers include three odd numbers, so the right call wins 3 times out of 5. Coin Toss: each guess is a 50/50 chance, so a 3-win streak for the grand prize has a 1-in-8 chance. Fifty To Win: two dice score only when the total's parity matches the round number; the rolls were later corrected to add two separate dice, so 7 is the most likely total, as with real dice. Each program asks again until a valid answer is typed.<br>
+>[Run demo](https://lukaskazmierczak.github.io/run/probability-games.html) · View code: [Odds and Evens](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/OddsAndEvens_Project/OddsAndEvens.py) · [Coin Toss](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/CoinToss_Project/CoinToss.py) · [Fifty To Win](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/FiftyToWin_Project/FiftyToWin.py)<br>
 >
 ><img src="images/python-odds-and-evens.png" width="400" alt="Sample output of Odds and Evens"><br>
-
->[**Coin Toss**](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/CoinToss_Project)<br>
->*CodeWizardsHQ · Beyond Basics with Python · Jul 2022*<br>
->A heads-or-tails guessing game: each correct guess extends a winning streak, 3 in a row wins the grand prize, and 2 wins a smaller prize. Each flip is a 50/50 chance, so reaching the grand prize has a 1-in-8 chance (½ × ½ × ½). The program asks again unless 1 or 2 is typed.<br>
->[Run demo](https://lukaskazmierczak.github.io/run/coin-toss-python.html) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/CoinToss_Project/CoinToss.py) · Type 1 for heads or 2 for tails each round<br>
->
-><img src="images/python-coin-toss.png" width="400" alt="Sample output of Coin Toss"><br>
-
->[**Fifty To Win — Dice Game**](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/FiftyToWin_Project)<br>
->*CodeWizardsHQ · Beyond Basics with Python · Jul 2022*<br>
->A dice game against the computer. Each round, both players roll two dice and score the total only when its parity (even or odd) matches the round number; the first to 50 points wins. Built from small functions for rolling, parity checks, and round summaries. The rolls were later corrected to add two separate dice, so 7 is the most likely total and 2 and 12 are the rarest, as with real dice.<br>
->[Run demo](https://lukaskazmierczak.github.io/run/fifty-to-win.html) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/FiftyToWin_Project/FiftyToWin.py) · Type your name, then press Enter to roll<br>
->
-><img src="images/python-fifty-to-win.png" width="400" alt="Sample output of Fifty To Win"><br>
 
 ## General Programming Foundations
 *Program design, user input, and game logic: the habits behind writing reliable research code.*
