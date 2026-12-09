@@ -9,17 +9,17 @@ The four courses covered Python, HTML and CSS, starting with the basics and buil
 ▶ Every project runs right in your browser. Look for the **Run demo** links below, or check out my [portfolio site](https://lukaskazmierczak.github.io).
 
 ## Probability & Simulation
-*Quantum measurements are random, so I need to know how to simulate randomness and check the results against what probability predicts.*
+*Quantum measurements are random so I need to be able to simulate randomness and check if the results match what probability predicts.*
 
 >[**Python Probability Games**](https://lukaskazmierczak.github.io/run/probability-games.html)<br>
 >*CodeWizardsHQ · Beyond Basics with Python · Jul 2022*<br>
->Three short games I made with random numbers, each with a probability idea behind it. Odds and Evens: the computer holds up 1 to 5 fingers, and three of those are odd, so the right call wins 3 times out of 5. Coin Toss: each guess is 50/50, so getting 3 in a row for the grand prize is a 1-in-8 chance. Fifty To Win: you only score when your dice total's parity (even or odd) matches the round number. I later fixed the rolls to add two separate dice, so 7 comes up most often, like with real dice. Every game asks again if you type something that isn't a valid answer.<br>
->[Run demo](https://lukaskazmierczak.github.io/run/probability-games.html) · View code: [Odds and Evens](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/OddsAndEvens_Project/OddsAndEvens.py) · [Coin Toss](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/CoinToss_Project/CoinToss.py) · [Fifty To Win](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/FiftyToWin_Project/FiftyToWin.py)<br>
+>Three short games I made with random numbers, each with a probability idea behind it. In Odds and Evens, the computer holds up 1 to 5 fingers, and three of those are odd, so the right call wins 3 times out of 5. In Coin Toss, each guess is 50/50, so getting 3 in a row for the grand prize is a 1-in-8 chance. In Fifty To Win, you only score when your dice total's parity (even or odd) matches the round number. I later fixed the rolls to add two separate dice, so 7 comes up most often, like with real dice. Every game asks again if you type something that isn't a valid answer.<br>
+>[Run demo](https://lukaskazmierczak.github.io/run/probability-games.html) · View code for [Odds and Evens](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/OddsAndEvens_Project/OddsAndEvens.py) · [Coin Toss](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/CoinToss_Project/CoinToss.py) · [Fifty To Win](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/FiftyToWin_Project/FiftyToWin.py)<br>
 >
 ><img src="images/python-odds-and-evens.png" width="400" alt="Sample output of Odds and Evens"><br>
 
 ## General Programming Foundations
-*Planning a program, handling what the user types and game logic, so my research code actually works.*
+*Research code has to actually work, and its the basics like planning a program, using classes and testing that make that happen.*
 
 >[**Geometry Assistant**](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/GeometryAssistant_Project)<br>
 >*CodeWizardsHQ · Beyond Basics with Python · Jul 2022*<br>
@@ -51,13 +51,13 @@ The four courses covered Python, HTML and CSS, starting with the basics and buil
 
 **Technical Skills**
 
-**Python:** Programming logic, functions, dictionaries, randomness, input validation, and interactive functionality <br>
-**HTML & CSS:** Webpage structure, styling, and user interface design <br>
-**Problem-Solving:** Applying programming concepts to complete projects <br>
-**Project Development:** Building and completing applications and websites <br>
+**Python** · Programming logic, functions, dictionaries, randomness, input validation, and interactive functionality <br>
+**HTML & CSS** · Webpage structure, styling, and user interface design <br>
+**Problem-Solving** · Applying programming concepts to complete projects <br>
+**Project Development** · Building and completing applications and websites <br>
 
 **Program Details**
 
-Program: CodeWizardsHQ — Level I <br>
-100 Hours of Coding Course Sequence: Intro to Programming with Python → Beyond Basics with Python → Webpages with HTML & CSS → Level I Capstone <br>
-Technologies: Python, HTML, CSS <br>
+Program · CodeWizardsHQ Level I <br>
+100 hours of coding courses · Intro to Programming with Python → Beyond Basics with Python → Webpages with HTML & CSS → Level I Capstone <br>
+Technologies · Python, HTML, CSS <br>
