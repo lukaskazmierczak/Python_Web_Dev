@@ -28,7 +28,7 @@ def display_welcome_banner():
 
 
 def roll_dice():
-    return randint(2, 12)
+    return randint(1, 6) + randint(1, 6)
 def is_even(number):
     return number % 2 == 0
 def is_odd(number):
