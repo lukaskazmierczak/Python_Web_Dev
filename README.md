@@ -2,14 +2,9 @@
 
 ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
 
-**Project Overview**
-These are Python projects from the CodeWizardsHQ Level I Programming & Web Development courses, which I finished in February 2023.
-The four courses covered Python, HTML and CSS, starting with the basics and building up to apps, games and websites. I grouped the projects by the skills they build for my quantum key distribution research.
-
-▶ Every project runs right in your browser. Look for the **Run demo** links below, or check out my [portfolio site](https://lukaskazmierczak.github.io).
+These are my first Python projects. I made most of them in the four CodeWizardsHQ Level I classes, which I finished in February 2023 when I was in 7th grade. Santa Search I made on my own. You can run every one of them in your browser with the Run demo links, or see them on my [portfolio site](https://lukaskazmierczak.github.io).
 
 ## Probability & Simulation
-*Quantum measurements are random, so I need to be able to simulate randomness and check if the results match what probability predicts.*
 
 >[**Python Probability Games**](https://lukaskazmierczak.github.io/run/probability-games.html)<br>
 >*CodeWizardsHQ · Beyond Basics with Python · Jul 2022*<br>
@@ -19,7 +14,6 @@ The four courses covered Python, HTML and CSS, starting with the basics and buil
 ><img src="images/python-odds-and-evens.png" width="400" alt="Sample output of Odds and Evens"><br>
 
 ## Coding Foundations
-*Research code has to actually work, and it's the basics like planning a program, using classes and testing that make that happen.*
 
 >[**Geometry Assistant**](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/GeometryAssistant_Project)<br>
 >*CodeWizardsHQ · Beyond Basics with Python · Jul 2022*<br>
@@ -56,18 +50,8 @@ The four courses covered Python, HTML and CSS, starting with the basics and buil
 >
 ><img src="images/python-wizard-game.png" width="400" alt="Sample output of the Wizard Game"><br>
 
-**Technical Skills**
-
-**Python** · Programming logic, functions, dictionaries, randomness, input validation, and interactive functionality <br>
-**HTML & CSS** · Webpage structure, styling, and user interface design <br>
-**Problem-Solving** · Applying programming concepts to complete projects <br>
-**Project Development** · Building and completing applications and websites <br>
-
-**Program Details**
-
-Program · CodeWizardsHQ Level I <br>
-100 hours of coding courses · Intro to Programming with Python → Beyond Basics with Python → Webpages with HTML & CSS → Level I Capstone <br>
-Technologies · Python, HTML, CSS <br>
+**Courses** <br>
+CodeWizardsHQ Level I, four classes and about 100 hours. Intro to Programming with Python, Beyond Basics with Python, Webpages with HTML & CSS, and the Level I Capstone. This is where I learned functions, loops, dictionaries, random numbers, checking what the user types, and my first HTML and CSS. <br>
 
 
 **Fall 2026 update** <br>
