@@ -35,6 +35,13 @@ The four courses covered Python, HTML and CSS, starting with the basics and buil
 >
 ><img src="images/python-movie-ratings.png" width="400" alt="Sample output of Movie Ratings"><br>
 
+>[**Santa Search**](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/SantaSearch_Project)<br>
+>*Personal project · Dec 2022*<br>
+>I made this game for my Grandma for Christmas when I was 12. I had just made it to my first capstone after four coding classes, and I wanted to show her and the rest of my family what I had learned. Santa lost his present, and you have to grab it without getting hit by the goblins. It runs Python in the browser using the CodeWizardsHQ wizardlib library.<br>
+>[Play it](https://lukaskazmierczak.github.io/run/santa-search/) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/SantaSearch_Project/program.py) · Click Start, then move Santa with W A S D<br>
+>
+><img src="images/python-santa-search.png" width="400" alt="Santa Search game screen"><br>
+
 >[**Rock Paper Scissors Simulator**](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/RockPaperScissors_Project)<br>
 >*CodeWizardsHQ · Level I · Feb 2023*<br>
 >Play Rock Paper Scissors against the computer as many times as you want. It keeps score and tells you who won when you stop playing.<br>
