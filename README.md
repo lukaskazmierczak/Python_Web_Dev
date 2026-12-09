@@ -61,3 +61,7 @@ The four courses covered Python, HTML and CSS, starting with the basics and buil
 Program · CodeWizardsHQ Level I <br>
 100 hours of coding courses · Intro to Programming with Python → Beyond Basics with Python → Webpages with HTML & CSS → Level I Capstone <br>
 Technologies · Python, HTML, CSS <br>
+
+
+**December 2026 update** <br>
+In December 2026 I went back through my old coursework, imported the code from my coursework repos into GitHub and cleaned it up. I used an AI assistant to help fix bugs, write these descriptions and set up the run links. The original programs are my own work from the classes listed above.
