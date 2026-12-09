@@ -12,6 +12,8 @@ The GIF is a recording of the real game. A test script pressed the keys.
 
 Showing my Grandma and my family the game on Christmas Day 2022.
 
+<img src="../images/santa-search-christmas.gif" width="480" alt="Lukas and his family watching his Grandma play Santa Search on Christmas Day 2022, short clip with no sound">
+
 ## Files
 - `program.py` is my game code.
 - `images` has the pictures the game uses.
