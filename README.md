@@ -37,7 +37,7 @@ The four courses covered Python, HTML and CSS, starting with the basics and buil
 
 >[**Santa Search**](https://github.com/lukaskazmierczak/Python_Web_Dev/tree/main/SantaSearch_Project)<br>
 >*Personal project · Dec 2022*<br>
->I made this game for my Grandma for Christmas when I was 12. I had just made it to my first capstone after four coding classes, and I wanted to show her and the rest of my family what I had learned. Santa lost his present, and you have to grab it without getting hit by the goblins. It runs Python in the browser using the CodeWizardsHQ wizardlib library.<br>
+>I made this game for my Grandma for Christmas when I was 12. I had just made it to my first capstone after four coding classes, and I wanted to show her and the rest of my family what I had learned. Santa lost his present, and you have to grab it without getting hit by the goblins. I made it after building a wizard game in my coding class. I wrote my own game code and swapped in a Santa, a present and a toy factory background I found online. It runs Python in the browser using the CodeWizardsHQ wizardlib library.<br>
 >[Play it](https://lukaskazmierczak.github.io/run/santa-search/) · [View code](https://github.com/lukaskazmierczak/Python_Web_Dev/blob/main/SantaSearch_Project/program.py) · Click Start, then move Santa with W A S D<br>
 >
 ><img src="images/santa-search.gif" width="400" alt="Lukas showing his Grandma and family Santa Search on Christmas Day 2022, then the game being played, Santa dodges the goblins and grabs the present"><br>
