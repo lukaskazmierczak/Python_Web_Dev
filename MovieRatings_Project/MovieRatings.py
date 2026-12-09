@@ -5,17 +5,17 @@ def view_all_movies():
 
 
 def view_movie():
-    name = input("What is the name of the movie that you would like to view?")
-    rating = movies[name]
+    name = input("What is the name of the movie that you would like to view? ")
     if name in movies:
+        rating = movies[name]
         print(f"{name} is rated {rating}")
     else:
         print(f"Sorry, I couldn't find a movie called {name}.")
 
 
 def add_movie():
-    name = input("What is the name of the movie?")
-    rating = input("What is the rating of the movie?")
+    name = input("What is the name of the movie? ")
+    rating = input("What is the rating of the movie? ")
     if name in movies:
         print(f"{name} is already in your movie list!")
         return
@@ -24,8 +24,8 @@ def add_movie():
     
 
 def update_movie():
-    name = input("What is the name of the movie?")
-    rating = input("What is the new rating of the movie?")
+    name = input("What is the name of the movie? ")
+    rating = input("What is the new rating of the movie? ")
     if name not in movies:
         print(f"{name} is not in your movie list!")
         return
@@ -34,7 +34,7 @@ def update_movie():
 
 
 def remove_movie():
-    name = input("What movie would you like to remove?")
+    name = input("What movie would you like to remove? ")
     if name in movies:
         movies.pop(name)
         print(f"{name} was removed.")
@@ -50,7 +50,11 @@ movies = {"Troll Land": 0.1,
          "Shrek": 5}
 
 while True:
-    choice = int(input(options))
+    choice = input(options)
+    if not choice.isdigit():
+        print(f"{choice} is not a valid option.")
+        continue
+    choice = int(choice)
 
     if choice == 1:
         view_all_movies()
