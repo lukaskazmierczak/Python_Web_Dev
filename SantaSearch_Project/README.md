@@ -4,9 +4,9 @@ I made this game for my Grandma for Christmas when I was 12. I had just made it 
 
 **[Play it](https://lukaskazmierczak.github.io/run/santa-search/)** · Click Start, then move Santa with W A S D
 
-<img src="../images/santa-search.gif" width="480" alt="Santa Search being played, Santa dodges the goblins and grabs the present">
+<img src="../images/santa-search.gif" width="480" alt="Lukas showing his Grandma and family Santa Search on Christmas Day 2022, then the game being played, Santa dodges the goblins and grabs the present">
 
-The GIF is a recording of the real game. A test script pressed the keys.
+The GIF starts and ends with clips from Christmas Day 2022. The middle part is a recording of the real game, where a test script pressed the keys.
 
 <img src="../images/santa-search-christmas.jpg" width="480" alt="Lukas and his family watching his Grandma play Santa Search on Christmas Day 2022">
 
