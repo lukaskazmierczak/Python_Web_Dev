@@ -10,7 +10,7 @@ The GIF starts and ends with clips from Christmas Day 2022. The middle part is a
 
 ## Files
 - `program.py` is my game code.
-- `images` has the pictures the game uses. None of them are mine. I found the Santa, the present and the toy factory background online, and the goblin was either from my class wizard game or something I found online too.
+- `images` has the pictures the game uses.
 - `index.html` is the original page from CodeWizardsHQ. It only runs on the CodeWizardsHQ site, so the playable version is on my portfolio site.
 - `wizardlib.py` is a library from CodeWizardsHQ, not code I wrote. It adds commands like `add_image` and `check_collision`. It is included so the game can run outside CodeWizardsHQ.
 
